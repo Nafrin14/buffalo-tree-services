@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "build:github": "vite build --mode github",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "build:github": "node init && vite build --mode github",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build:github",
